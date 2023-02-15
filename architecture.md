@@ -35,8 +35,7 @@ UI elementsは、[Widget](https://github.com/LeoAndo/flutter_github_search/blob/
 - data layer
   - 小規模アプリでは、`domain entity` と `mapper`は不要かもしれない。`data entity`を直接UIレイヤーで使う。
     - https://www.youtube.com/watch?t=79&v=cfak1jDKM_4&feature=youtu.be
-  - 異常系は、シールドクラスで作成したカスタムExceptionをthrowさせる。シールドにしておくとUIレイヤー側でチェック漏れを防げる。
-    - 現状、シールドの実装は[freezed](https://pub.dev/packages/freezed/versions)に頼っている。
+  - 異常系は、シールドクラスで作成したカスタムExceptionをthrowさせる。シールドにしておくとUIレイヤー側でチェック漏れを防げる。[issue](https://github.com/LeoAndo/flutter_github_search/issues/20)
   - [Threading](https://developer.android.com/jetpack/guide/data-layer#threading)
 
 - Proguard / R8 (For Android)
