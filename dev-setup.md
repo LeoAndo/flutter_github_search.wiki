@@ -20,9 +20,9 @@ Vscodeの拡張機能でチーム内で統一させたいものは[extensions.js
 
 <img width="520" alt="スクリーンショット 2023-02-15 15 18 20" src="https://user-images.githubusercontent.com/16476224/218948182-60d66445-dece-4f4d-9dab-b014305af058.png">
 
-1: 拡張機能ボタンをクリック
-2: 入力欄に「@recommended」と入力する
-3: 結果表示された拡張機能を全てインストールする (`extensions.json`の設定値により、ここの表示内容は変わります。)
+1: 拡張機能ボタンをクリック<br>
+2: 入力欄に「@recommended」と入力する<br>
+3: 結果表示された拡張機能を全てインストールする (`extensions.json`の設定値により、ここの表示内容は変わります。)<br>
 
 
 # STEP5: アクセストークンの設定
