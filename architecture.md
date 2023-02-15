@@ -42,3 +42,15 @@ UI elementsは、[Widget](https://github.com/LeoAndo/flutter_github_search/blob/
 - Proguard / R8 (For Android)
   - Stableのライブラリを使わないと、本番リリース時に思わぬトラブルを招くので、alpha版のライブラリは極力使わない。
   - Native Androidアプリの開発にて、Navigationライブラリのalpha版利用時に痛い思いをした。https://github.com/LeoAndo/AndroidAppTemplate/issues/40#issue-925121453
+
+
+# 利用パッケージ
+パッケージの利用は最小限にしたい<br>
+https://pub.dev/packages/cached_network_image/example<br>
+https://pub.dev/packages/logger/versions<br>
+https://pub.dev/packages/freezed/versions<br>
+https://pub.dev/packages/http/versions<br>
+https://pub.dev/packages/import_sorter/versions<br>
+https://pub.dev/packages/dynamic_color<br>
+https://pub.dev/packages/flutter_riverpod/versions<br>
+https://pub.dev/packages/package_info_plus/versions<br>
