@@ -12,7 +12,7 @@ UI elementsは、[Widget](https://github.com/LeoAndo/flutter_github_search/blob/
 
 ## 実装メモ
 - 各環境への切り替えは`dart-define-from-file`を使って制御します [PR](https://github.com/LeoAndo/flutter_github_search/pull/32)
-- API KEYなどの秘匿情報は、 [jsonファイル](https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/development.json#L5)で管理する運用にしています。
+- API KEYなどの秘匿情報は、[Dart-define-from-file](https://github.com/LeoAndo/flutter_github_search/blob/develop/.vscode/launch.json) + [環境変数ファイル](https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/development.json#L5)で管理する運用にしています。
   - チームメンバーはローカル環境にてここの値を書き換えます。 **より良い形を模索中....**
 - ui layer
   - シンプルなロジックであれば`StateNotifier`で直接Repositoryを呼び出します。
