@@ -28,7 +28,7 @@ UI elementsは、[Widget](https://github.com/LeoAndo/flutter_github_search/blob/
   - Pure Dartのコードで実装する意識(努力目標としたい)
     - FlutterSDK(packageが'flutter/*'で始まるもの)に依存しない運用にしたいが現状のFlutterアプリ開発では3rdライブラリに頼ることは必須といって良い。
   - [Threading](https://developer.android.com/jetpack/guide/domain-layer#threading)
-  - Model(kotlinでいう data class)はこのレイヤで持つ.[freezed](https://pub.dev/packages/freezed/versions)を使う。
+  - Model(data class)はこのレイヤで持つ.[freezed](https://pub.dev/packages/freezed/versions)を使う。
   - StateNotifierで同じロジックを作成したり、複数のRepositoryを呼び出してStateNotifierの処理が肥大化する場合はXXXUseCaseクラスを作成し処理を切り分ける運用にする。
     - https://www.youtube.com/watch?v=gIhjCh3U88I
 
