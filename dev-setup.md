@@ -24,7 +24,15 @@ Vscodeの拡張機能でチーム内で統一させたいものは[extensions.js
 2: 入力欄に「@recommended」と入力する
 3: 結果表示された拡張機能を全てインストールする (`extensions.json`の設定値により、ここの表示内容は変わります。)
 
-# STEP5: アプリのデバック実行
+
+# STEP5: アクセストークンの設定
+
+STEP1で作成した「fine-grained personal access token」をdart_defineは以下のjsonの環境変数に設定してください。<br>
+https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/development.json#L5<br>
+https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/production.json#L5<br>
+https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/staging.json#L5<br>
+
+# STEP6: アプリのデバック実行
 アプリ実行時のパラメータ設定をチーム内で統一させたいものは[launch.json](https://github.com/LeoAndo/flutter_github_search/blob/develop/.vscode/launch.json)に定義しています。<br>
 また、[Dart-define-from-file](https://github.com/LeoAndo/flutter_github_search/tree/develop/dart_define)を使ってビルドタイプごとの環境変数を切り替えています。<br>
 以下の通り、アプリのデバック実行を行ってください。<br>
