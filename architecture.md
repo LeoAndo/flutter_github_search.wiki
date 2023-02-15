@@ -46,7 +46,7 @@ UI elementsは、[Widget](https://github.com/LeoAndo/flutter_github_search/blob/
 
 # 利用パッケージ
 パッケージの利用は最小限にしたい<br>
-https://pub.dev/packages/cached_network_image/example<br>
+https://pub.dev/packages/cached_network_image/versions<br>
 https://pub.dev/packages/logger/versions<br>
 https://pub.dev/packages/freezed/versions<br>
 https://pub.dev/packages/http/versions<br>
