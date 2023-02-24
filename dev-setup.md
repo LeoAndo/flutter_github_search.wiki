@@ -14,6 +14,12 @@ git clone https://github.com/LeoAndo/flutter_github_search.git
 cd flutter_github_search
 ```
 
+次に、Vscode上のターミナルで以下のコマンドを実行します。<br>
+https://github.com/LeoAndo/flutter_github_search/blob/develop/.fvm/fvm_config.json#L2 に記載のバージョンを指定してください。<br>
+```
+fvm use 3.7.3
+```
+
 # STEP4: Vscodeの拡張機能のインストール
 Vscodeの拡張機能でチーム内で統一させたいものは[extensions.json](https://github.com/LeoAndo/flutter_github_search/blob/develop/.vscode/extensions.json)に定義しています。<br>
 `extensions.json`に指定した拡張機能を以下の手順に沿ってインストールします。すでにインストール済みの人はスキップしいてください<br>
