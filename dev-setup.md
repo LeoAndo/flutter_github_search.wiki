@@ -20,6 +20,8 @@ https://github.com/LeoAndo/flutter_github_search/blob/develop/.fvm/fvm_config.js
 fvm use 3.7.3
 ```
 
+コマンド実行が完了したらVS codeを再起動してください。
+
 # STEP4: Vscodeの拡張機能のインストール
 Vscodeの拡張機能でチーム内で統一させたいものは[extensions.json](https://github.com/LeoAndo/flutter_github_search/blob/develop/.vscode/extensions.json)に定義しています。<br>
 `extensions.json`に指定した拡張機能を以下の手順に沿ってインストールします。すでにインストール済みの人はスキップしいてください<br>
