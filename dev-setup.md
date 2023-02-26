@@ -49,3 +49,21 @@ https://github.com/LeoAndo/flutter_github_search/blob/develop/dart_define/stagin
 
 <img width="423" alt="スクリーンショット 2023-02-15 15 23 59" src="https://user-images.githubusercontent.com/16476224/218949149-05f35c18-0a59-4a83-bb69-d526731d2774.png">
 
+**STEP7以降は、ローカル環境でリリースビルドを行いたい場合に必要です。<br>**
+
+## STEP7: リリース用の署名ファイルの作成
+[手順](https://developer.android.com/studio/publish/app-signing?hl=ja#generate-key)　を参考に作成してください。<br>
+作成した署名ファイルを「プロジェクト/android/」直下に配置してください。<br>
+
+## STEP8: リリース用の署名ファイルのパスワード設定
+
+### `local.properties`を以下の通り設定値追加してください。
+
+<img width="571" alt="スクリーンショット 2023-02-26 11 30 19" src="https://user-images.githubusercontent.com/16476224/221388972-b729d002-6b2e-401d-89b3-32305d09a52c.png">
+
+### MakeFileを使ってリリースビルドします
+
+https://github.com/LeoAndo/flutter_github_search/blob/develop/Makefile#L44:L46
+```
+make build-android-prod
+```
